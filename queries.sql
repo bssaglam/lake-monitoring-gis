@@ -1,4 +1,3 @@
--- Run one at a time in QGIS: DB Manager > Virtual Layers > SQL Window
 
 -- Q1: Yearly area change of Lake Burdur (SDG 6.6.1)
 SELECT w.year, w.area_km2,
