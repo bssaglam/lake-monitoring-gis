@@ -9,6 +9,7 @@ SDG indicator: 6.6.1
 - build_db.py: generates the database from turkey_lakes.gpkg
 - er_diagram.md, design_diagrams.md: diagrams
 - lake_monitor.qgz: QGIS project file (open in QGIS)
+- images about the diagrams
 
 ## Data
 Lake polygons: HydroLAKES v1.0 (CC BY 4.0).
